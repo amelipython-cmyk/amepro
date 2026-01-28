@@ -1,0 +1,10 @@
+body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ; /* Familia de fuentes */
+    font-size: px; /* El tamaño de la fuente principal en el tag <p></p> */
+    background-color: rgb(168, 196, 231); /* El color del fondo de la página web */
+    color: #348fda; /* El color del texto*/ 
+}
+h1 {
+    color: rgb(172, 32, 172); /* El color de la cabecera */
+    font-size: 35px; /* El tamaño de la fuente de la cabecera */
+    font-family: Georgia, serif; /* La familia tipográfica utilizada en la cabecera */}
